@@ -7,21 +7,24 @@ var ErrDivisionByZero = errors.New("division by zero")
 
 // Add возвращает сумму a и b.
 func Add(a, b float64) float64 {
-	panic("not implemented")
+	return a + b;
 }
 
 // Subtract возвращает разность a и b.
 func Subtract(a, b float64) float64 {
-	panic("not implemented")
+	return a - b;
 }
 
 // Multiply возвращает произведение a и b.
 func Multiply(a, b float64) float64 {
-	panic("not implemented")
+	return a * b;
 }
 
 // Divide возвращает частное a и b.
 // Если b равно нулю, возвращает ErrDivisionByZero.
 func Divide(a, b float64) (float64, error) {
-	panic("not implemented")
+	if b == 0 {
+		return 0, ErrDivisionByZero;
+	}
+	return a / b, nil;
 }
