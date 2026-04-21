@@ -1,0 +1,15 @@
+---
+version: 1
+language: "GO"
+check:
+  type: "UNIT_TESTS"
+  command: "go test -json ./..."
+  workdir: "."
+attempts:
+  max: 3
+privateTests:
+  enabled: true
+  targetPath: "."
+scoring:
+  strategy: "PASS_RATE"
+  maxScore: 100.00
